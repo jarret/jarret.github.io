@@ -60,6 +60,7 @@ Jarret builds reliable backend systems for payments, storage and real-time appli
         font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
     }
     h1, h2, h3, p { margin: 0; }
+    p { text-wrap: pretty; }
     a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
     a:hover { text-decoration-thickness: 2px; }
     a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
@@ -70,6 +71,7 @@ Jarret builds reliable backend systems for payments, storage and real-time appli
     h1 { font-size: 38px; line-height: 1.1; letter-spacing: -0.02em; }
     .role { margin-top: 4px; color: var(--muted); font-size: 18px; }
     .bio { margin-top: 12px; max-width: 34em; }
+    .nowrap { white-space: nowrap; }
     .contact { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
 
     /* Sections: dates on the left, details on the right */
@@ -123,7 +125,7 @@ Jarret builds reliable backend systems for payments, storage and real-time appli
     <div>
         <h1>Jarret Dyrbye</h1>
         <p class="role">Software Developer, Alberta, Canada</p>
-        <p class="bio">Jarret builds reliable backend systems for payments, storage and real-time applications.</p>
+        <p class="bio">Jarret builds reliable backend systems for payments, storage and <span class="nowrap">real-time</span> applications.</p>
         <nav class="contact" aria-label="Contact">
             <a href="mailto:jarret.dyrbye@gmail.com">Email</a>
             <a href="https://github.com/jarret">GitHub</a>
