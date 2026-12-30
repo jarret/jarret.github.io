@@ -59,7 +59,7 @@ Jarret is a seasoned software developer specializing in fintech, web backend and
         color: var(--ink);
         font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
     }
-    h1, h2, h3, h4, p, ul { margin: 0; }
+    h1, h2, h3, p { margin: 0; }
     a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
     a:hover { text-decoration-thickness: 2px; }
     a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
@@ -73,7 +73,7 @@ Jarret is a seasoned software developer specializing in fintech, web backend and
     .contact { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
 
     /* Sections: dates on the left, details on the right */
-    section { margin-top: 48px; border-top: 2px solid var(--ink); }
+    section { margin-top: 36px; border-top: 2px solid var(--ink); }
     h2 { padding: 10px 0 6px; font-size: 22px; line-height: 1.3; }
     .row {
         display: grid;
@@ -83,31 +83,19 @@ Jarret is a seasoned software developer specializing in fintech, web backend and
         border-top: 1px solid var(--line);
     }
     .when { color: var(--muted); font-size: 15px; line-height: 25px; }
-    .when img { display: block; height: 28px; width: auto; margin-top: 8px; }
-    .when img.tall { height: 48px; }
     h3 { font-size: 18px; line-height: 25px; }
-    h4 { font-size: 16px; line-height: 25px; }
     h3 span { font-weight: normal; }
-    .row p { margin-top: 4px; max-width: 40em; }
-    .row ul { margin-top: 6px; padding-left: 18px; max-width: 40em; }
-    .row li { margin-top: 3px; }
-    .row li::marker { color: var(--muted); }
-    .venue { color: var(--muted); font-size: 15px; }
-    .venue + p { margin-top: 10px; }
-    .compact .row { padding: 9px 0; }
-    .compact .row p { margin: 0; }
-    .plain { padding: 0; list-style: none; }
-    .plain li { padding: 9px 0; border-top: 1px solid var(--line); }
+    .row p { max-width: 40em; }
+    h3 + p { margin-top: 4px; }
 
     @media (max-width: 640px) {
         body { padding: 24px 18px 48px; }
         header { display: block; }
         header img { width: 120px; height: 120px; margin-bottom: 16px; }
         h1 { font-size: 32px; }
-        section { margin-top: 36px; }
+        section { margin-top: 28px; }
         .row { display: block; }
-        .when img { margin: 4px 0 6px; }
-        .contact a, .plain a { padding: 4px 0; }
+        .contact a { padding: 4px 0; }
     }
     @media print {
         body { max-width: none; padding: 0; font-size: 11pt; }
@@ -135,7 +123,7 @@ Jarret is a seasoned software developer specializing in fintech, web backend and
     <div>
         <h1>Jarret Dyrbye</h1>
         <p class="role">Software Developer, Alberta, Canada</p>
-        <p class="bio">Jarret is a seasoned software developer specializing in fintech, web backend and asynchronous protocols.</p>
+        <p class="bio">Jarret is a seasoned software developer specializing in fintech, web backend and asynchronous protocols. Available for client consulting work.</p>
         <nav class="contact" aria-label="Contact">
             <a href="mailto:jarret.dyrbye@gmail.com">Email</a>
             <a href="https://github.com/jarret">GitHub</a>
@@ -149,262 +137,51 @@ Jarret is a seasoned software developer specializing in fintech, web backend and
 
 <section>
     <h2>Experience</h2>
-
     <div class="row">
-        <div class="when">Jan 2017 – Present</div>
-        <div>
-            <h3>Freelance Consultant <span>– Self Employed</span></h3>
-            <p>Available for client consulting work. Please <a href="mailto:jarret.dyrbye@gmail.com">contact</a> for more info.</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">Jun 2020 – Present
-            <img src="img/moneysocket.png" alt="">
-        </div>
+        <div class="when">2020 – Present</div>
         <div>
             <h3><a href="https://socket.money">Moneysocket</a> <span>– Founder/Creator</span></h3>
-            <p>An open source protocol to allow an ecosystem of applications to interconnect and exchange money frictionlessly.</p>
-            <ul>
-                <li>Bootstrapped the project</li>
-            </ul>
+            <p>An open source protocol that lets applications interconnect and exchange money.</p>
         </div>
     </div>
-
     <div class="row">
-        <div class="when">Jan 2017 – Present
-            <img src="img/primevr.png" alt="">
-        </div>
+        <div class="when">2017 – Present</div>
         <div>
             <h3><a href="https://primevr.io">PrimeVR</a> <span>– Founder</span></h3>
-            <p>PrimeVR was founded to build innovative applications of VR and cryptocurrency technologies for user-facing applications. We are most interested in ways of reducing the barriers to entry between compelling new technology and end users.</p>
+            <p>VR and cryptocurrency applications, including <a href="https://sparkshot.io">Sparkshot</a>, an art platform driven by Lightning Network micropayments.</p>
         </div>
     </div>
-
     <div class="row">
-        <div class="when">Jun 2018 – Present
-            <img src="img/sparkshot.png" alt="">
-        </div>
-        <div>
-            <h4>PrimeVR project: <a href="https://sparkshot.io">Sparkshot</a></h4>
-            <p>An art platform driven by Lightning Network. It allows visual artists to upload and debut artwork via micropayments provided by users.</p>
-            <ul>
-                <li>Built backend systems in Python with Twisted, Flask and other frameworks to serve browser clients over WebSockets.</li>
-                <li>Built interfaces with C-Lightning and tracks micropayment.</li>
-                <li>Architected application stack for low-latency and horizontal scaling to match customer demand.</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">Dec 2017 – Dec 2018
-            <img class="tall" src="img/forkdrop-logo-name-banner-transparent.png" alt="">
-        </div>
-        <div>
-            <h4>PrimeVR project: <a href="https://forkdrop.io">Forkdrop</a></h4>
-            <p>A detailed directory of Bitcoin fork projects and cryptocurrency exchanges which allow deposit and trade. It serves Bitcoin holders by helping them determine their fork and airdrop coin holdings and provides directions on the complex tasks of safely claiming and selling these tokens.</p>
-            <ul>
-                <li>Build backend for generating and cross-linking dataset from structured inputs</li>
-                <li>Ongoing monitoring and research of updates to the dataset.</li>
-                <li>Delivered extensive, friendly, user guide documentation to assist a variety of skillsets and existing knowledge.</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">Aug 2017 – Dec 2017</div>
-        <div>
-            <h4>PrimeVR project: Canceled WebVR Art Project</h4>
-            <p>A web-delivered and web-based VR experience for the visualization and enjoyment of tokenized memes and collectables. It was an attempt to find avenues of monetization without an app store and access end-users without an installed binary. While canceled, this project was a conceptual predecessor to <a href="https://sparkshot.io">sparkshot.io</a></p>
-            <ul>
-                <li>Built Python-based engine for generation of 3D WebVR spaces based on combination of structural markup, blockchain state, out-of-band tokenized art metadata.</li>
-                <li>Interfaced with <b>bitcoind</b> and <b>counterparty-lib</b> to receive on-chain payments and new state.</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">Feb 2017 – Aug 2017
-            <img class="tall" src="img/ddr-logo.png" alt="">
-        </div>
-        <div>
-            <h4>PrimeVR project: <a href="https://dashdashrun.com">Dash Dash Run!</a></h4>
-            <p>A virtual reality arcade running game for HTC Vive and Oculus Rift. Succeeded with a novel mechanic of headset and controller data tracking as a gameplay mechanic to simulate multiplayer races against recordings that move like real players without the need for real-time matchmaking.</p>
-            <ul>
-                <li>Built web backend in Python to collect data out of the engine and validate player movement data and publish for other instances of the game to access.</li>
-                <li>Built movement engine for Unity/C# to collect and play back spatial data.</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">Jan 2008 – Jan 2017</div>
+        <div class="when">2008 – 2017</div>
         <div>
             <h3>Dell EMC <span>– Senior Software Engineer</span></h3>
-            <p class="venue">
-                Dell EMC, Oct 2016 – Jan 2017<br>
-                EMC, Sep 2008 – Oct 2016<br>
-                YottaYotta, Jan 2008 – Sep 2008
-            </p>
-            <p><a href="https://en.wikipedia.org/wiki/EMC_VPLEX">EMC VPLEX</a> is a virtual computer data storage product introduced by EMC Corporation in May 2010. VPLEX implements a distributed "virtualization" layer within and across geographically disparate Fibre Channel storage area networks and data centers.</p>
-            <ul>
-                <li>Worked on the core development team that built and launched the core node technology for the product.</li>
-                <li>Wrote multi-node distributed system code in a non-preemptive thread model.</li>
-                <li>Maintained, re-vamped, and extended a SCSI initiator stack for interfacing with high-availability block storage across a distributed cluster.</li>
-                <li>Wrote and maintained test automation frameworks to allow delivery of robust test coverage along with product code.</li>
-            </ul>
+            <p>Core development of <a href="https://en.wikipedia.org/wiki/EMC_VPLEX">VPLEX</a>, a distributed storage virtualization product for data centers.</p>
         </div>
     </div>
 </section>
 
 <section>
-    <h2>Education: University of Alberta, 2001–2007</h2>
-
+    <h2>Education</h2>
     <div class="row">
-        <div class="when">2008</div>
+        <div class="when">2001 – 2007</div>
         <div>
-            <h3>Master of Science in Electrical and Computer Engineering</h3>
-            <p>Thesis work in Machine Learning / AI involving Neuro-fuzzy networks applied to self-classification of server workloads. <a href="misc/JarretDyrbye-ThesisFinal.pdf">Full thesis (PDF)</a></p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2005</div>
-        <div>
-            <h3>Bachelor of Science in Computer Engineering</h3>
-            <p>Computer Engineering: Software Option specialization.<br>
-            Capstone project work: PalmOS mobile development and applied cryptography.</p>
-        </div>
-    </div>
-</section>
-
-<section class="compact">
-    <h2>Speaking</h2>
-
-    <div class="row">
-        <div class="when">2020-11-06</div>
-        <div>
-            <p><a href="https://lightningjunkies.net/lnj039-jd-and-dean-talk-nfts-and-microtransactions/">JD and Dean Talk NFTs and Microtransactions</a></p>
-            <p class="venue">Lightning Junkies Podcast Episode 39</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2020-09-07</div>
-        <div>
-            <p><a href="https://bitcoin-takeover.com/s6-e7-jarret-dyrbye-jd2983-on-lightning-development-sparkshot-io-socket-money/">On Lightning Development, SparkShot.io &amp; Socket.Money</a></p>
-            <p class="venue">Bitcoin Takeover Podcast S6 E7</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">202x</div>
-        <div>
-            <p><a href="https://www.youtube.com/playlist?list=PLqE3dWTuqRc8p8C3O_zlbrkYuGENCaVqp">Moneysocket In Action</a></p>
-            <p class="venue">Moneysocket Demos and Development Journal Playlists</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2020-02-19</div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=bQ27CbRiSkI">The Onion Router and TAILS</a></p>
-            <p class="venue">Edmonton Bitcoin Meetup Presentation</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when"></div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=h6cZb4uDPa0">Building on Bitcoin's Lightning Network with JD</a></p>
-            <p class="venue">BTC Sessions Demo</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2019-10-16</div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=9YigAoMMmKQ">A Tour of bitcoind</a></p>
-            <p class="venue">Edmonton Bitcoin Meetup Presentation</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2019-08-21</div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=8dPZIgGWYo4">Do Block Explorers Suck? How You Can Improve Your Privacy and Do Better</a></p>
-            <p class="venue">Edmonton Bitcoin Meetup Presentation</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2019-05-22</div>
-        <div>
-            <p><a href="https://youtu.be/mCjU3-dY0OU">The Gumball Machines are in Charge: Blockchains and Decentralization</a></p>
-            <p class="venue">Edmonton Bitcoin Meetup Presentation</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when"></div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=N4-rrps_d14">Lightning Network Jukebox at the Bitcoin Rodeo</a></p>
-            <p class="venue">BTC Sessions Demo</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2019-01-16</div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=A6qWCkbasxI">The Wild West of Money</a></p>
-            <p class="venue">Edmonton Bitcoin Meetup Presentation (co-presenter)</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when">2018-08-21</div>
-        <div>
-            <p><a href="misc/YEGSEC-2018-08-21-bitcoin-presentation.pdf">Straight Talk on Bitcoin and Blockchain: Cutting through the BS to get to the tech and stuff you need to know.</a></p>
-            <p class="venue">YEGSEC Presentation Slides</p>
-        </div>
-    </div>
-
-    <div class="row">
-        <div class="when"></div>
-        <div>
-            <p><a href="https://www.youtube.com/watch?v=Pm3X_MWgj6g">What is a Blockchain fork, and why the hell is it so contentious!</a></p>
-            <p class="venue">Bitcoin Uncensored interview</p>
+            <h3>University of Alberta</h3>
+            <p>MSc in Electrical and Computer Engineering (<a href="misc/JarretDyrbye-ThesisFinal.pdf">thesis</a>)<br>
+            BSc in Computer Engineering</p>
         </div>
     </div>
 </section>
 
 <section>
-    <h2>Organizations</h2>
-    <ul class="plain">
-        <li><a href="https://www.meetup.com/yegbitcoin/">Edmonton Bitcoin Meetup</a> – Co-Organizer</li>
-        <li><a href="https://edmontonbitcoin.org">Edmonton Bitcoin Association</a> – Co-Founder, Director</li>
-        <li>APEGA – Formerly a P.Eng; currently inactive; in good standing</li>
-    </ul>
-</section>
-
-<section>
-    <h2>Open Source Projects</h2>
-    <ul class="plain">
-        <li><a href="https://github.com/jarret/onionstudio">Onion Studio</a> – <a href="https://onion.studio">homepage</a> (no longer running live)</li>
-        <li><a href="https://github.com/jarret/bannerpunk">BannerPunk!</a> (no longer running live)</li>
-        <li><a href="https://github.com/jarret/lfizz">WIP: Lightning Network Soda Vending Machine (RaspberryPi-Based)</a></li>
-        <li><a href="https://github.com/jarret/lightning-station">Lightning Network Jukebox Node</a></li>
-        <li><a href="https://github.com/jarret/raspi-uart-waveshare">Waveshare E-Ink Display Software Driver for Raspberry Pi GPIO</a></li>
-        <li><a href="https://github.com/jarret/mock-c-lightning">mock-c-lightning</a></li>
-    </ul>
-</section>
-
-<section>
-    <h2>Other Links</h2>
-    <ul class="plain">
-        <li><a href="https://jarretdyrbye.wordpress.com/2013/12/31/a-diy-power-supply-for-hi-fi-usb-audio-with-your-raspberry-pi/">A DIY Power Supply For Hi-Fi USB Audio for a Raspberry Pi</a></li>
-        <li><a href="https://github.com/isle2983/bip38-pi-airgap">Raspberry Pi Bitcoin Airgap Signer</a></li>
-    </ul>
+    <h2>Community</h2>
+    <div class="row">
+        <div class="when">Organizing</div>
+        <p>Co-organizer of the <a href="https://www.meetup.com/yegbitcoin/">Edmonton Bitcoin Meetup</a>; co-founder and director of the <a href="https://edmontonbitcoin.org">Edmonton Bitcoin Association</a>.</p>
+    </div>
+    <div class="row">
+        <div class="when">Speaking</div>
+        <p>Podcast guest on <a href="https://lightningjunkies.net/lnj039-jd-and-dean-talk-nfts-and-microtransactions/">Lightning Junkies</a> and <a href="https://bitcoin-takeover.com/s6-e7-jarret-dyrbye-jd2983-on-lightning-development-sparkshot-io-socket-money/">Bitcoin Takeover</a>.</p>
+    </div>
 </section>
 
 </main>
